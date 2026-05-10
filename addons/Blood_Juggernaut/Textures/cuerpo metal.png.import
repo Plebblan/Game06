@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d0m4frc23eucx"
-path.s3tc="res://.godot/imported/low casco dolor.png-b5550cba6136aebe8e2f6d7c6cbf2da5.s3tc.ctex"
+uid="uid://dflvr2ebb4lj0"
+path.s3tc="res://.godot/imported/cuerpo metal.png-8bcac54b67284cb60049d35aefb1208e.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://addons/Blood Juggernaut/Textures/low casco dolor.png"
-dest_files=["res://.godot/imported/low casco dolor.png-b5550cba6136aebe8e2f6d7c6cbf2da5.s3tc.ctex"]
+source_file="res://addons/Blood_Juggernaut/Textures/cuerpo metal.png"
+dest_files=["res://.godot/imported/cuerpo metal.png-8bcac54b67284cb60049d35aefb1208e.s3tc.ctex"]
 
 [params]
 

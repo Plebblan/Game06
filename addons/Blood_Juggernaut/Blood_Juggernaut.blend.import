@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://2pqce52cnixm"
-path="res://.godot/imported/Blood Juggernaut .blend-08ef452870efeff96e9254d19318bfe0.scn"
+uid="uid://7qhx88d1ey36"
+path="res://.godot/imported/Blood_Juggernaut.blend-26c8921e664aa19d44c326ab9f8bc6ec.scn"
 
 [deps]
 
-source_file="res://addons/Blood Juggernaut/Blood Juggernaut .blend"
-dest_files=["res://.godot/imported/Blood Juggernaut .blend-08ef452870efeff96e9254d19318bfe0.scn"]
+source_file="res://addons/Blood_Juggernaut/Blood_Juggernaut.blend"
+dest_files=["res://.godot/imported/Blood_Juggernaut.blend-26c8921e664aa19d44c326ab9f8bc6ec.scn"]
 
 [params]
 

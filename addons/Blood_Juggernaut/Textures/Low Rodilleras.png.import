@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://qym38tcb8eai"
-path.s3tc="res://.godot/imported/Low Rodilleras.png-56b8c8c76c88074e81092ebf055a2974.s3tc.ctex"
+path.s3tc="res://.godot/imported/Low Rodilleras.png-8412e23a52677ad88c16229ae836c0bc.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://addons/Blood Juggernaut/Textures/Low Rodilleras.png"
-dest_files=["res://.godot/imported/Low Rodilleras.png-56b8c8c76c88074e81092ebf055a2974.s3tc.ctex"]
+source_file="res://addons/Blood_Juggernaut/Textures/Low Rodilleras.png"
+dest_files=["res://.godot/imported/Low Rodilleras.png-8412e23a52677ad88c16229ae836c0bc.s3tc.ctex"]
 
 [params]
 
